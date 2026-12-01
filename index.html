@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./styel.css">
+</head>
+
+<body>
+    <section class="portrait">
+        <img id="sourceImage" class="portrait__source" src="./image/me.jpeg" alt="Portrait">
+        <canvas id="portraitCanvas" class="portrait__canvas"></canvas>
+        <p id="statusText" class="portrait__status"></p>
+
+        <div class="portrait__controls">
+            <button id="modeBtn" class="portrait__btn" type="button">Mode: Dots</button>
+            <button id="scatterBtn" class="portrait__btn" type="button">Scatter</button>
+            <label class="portrait__btn">
+                Change photo
+                <input id="photoInput" class="portrait__file" type="file" accept="image/*">
+            </label>
+        </div>
+    </section>
+
+    <script type="module" src="./app.js"></script>
+</body>
+
+</html>
